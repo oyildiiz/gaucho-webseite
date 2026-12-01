@@ -5,7 +5,7 @@ export function pruefeBestellung(b = {}) {
     lomo: { name: 'Lomo (Rinderfilet)', stueck: 45.70, portion: 50.70 },
     'bife-ancho': { name: 'Bife Ancho (Entrecôte)', stueck: 37.50, portion: 42.50 },
     bife: { name: 'Bife (Rumpsteak)', stueck: 28.90, portion: 33.90 },
-    churrasco: { name: 'Churrasco (Hüftsteak)', stueck: 22.90, portion: 23.50 },
+    churrasco: { name: 'Churrasco (Hüftsteak)', stueck: 23.50, portion: 28.90 },
     lammkrone: { name: 'Lammkrone (Neuseeland)', stueck: 39.90 }
   };
   // Ganze Stücke: Gewichtsspanne je Stück in kg (Richtpreis mit dem Mittelwert)

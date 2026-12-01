@@ -110,7 +110,7 @@
           "id": "stueck",
           "name": "Am Stück",
           "info": "Ganze Rinderhüfte, ca. 2,5–3,5 kg (genaues Gewicht je nach Lager)",
-          "preis_kg": 22.9,
+          "preis_kg": 23.5,
           "art": "ganz",
           "gewicht_kg": [
             2.5,
@@ -121,7 +121,7 @@
           "id": "portion",
           "name": "Portioniert",
           "info": "Küchenfertig zugeschnitten",
-          "preis_kg": 23.5,
+          "preis_kg": 28.9,
           "art": "steak",
           "min_g": 200,
           "schritt_g": 100,
