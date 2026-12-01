@@ -2,10 +2,10 @@ import { begruessung, bestaetigung, SIG_HTML } from './senden.mjs';
 // Prüft die Eingaben serverseitig (Browserwerte zählen nicht) und baut Mail und Telegram-Nachricht. Gleiche Logik wie früher in n8n.
 export function pruefeBestellung(b = {}) {
   const PREISE = {
-    lomo: { name: 'Lomo (Rinderfilet)', stueck: 43.90, portion: 48.90 },
-    'bife-ancho': { name: 'Bife Ancho (Entrecôte)', stueck: 36.90, portion: 41.90 },
+    lomo: { name: 'Lomo (Rinderfilet)', stueck: 45.70, portion: 50.70 },
+    'bife-ancho': { name: 'Bife Ancho (Entrecôte)', stueck: 37.50, portion: 42.50 },
     bife: { name: 'Bife (Rumpsteak)', stueck: 28.90, portion: 33.90 },
-    churrasco: { name: 'Churrasco (Hüftsteak)', stueck: 22.90, portion: 28.90 },
+    churrasco: { name: 'Churrasco (Hüftsteak)', stueck: 22.90, portion: 23.50 },
     lammkrone: { name: 'Lammkrone (Neuseeland)', stueck: 39.90 }
   };
   // Ganze Stücke: Gewichtsspanne je Stück in kg (Richtpreis mit dem Mittelwert)
