@@ -4,51 +4,50 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:210mm;height:297mm;background:#fff;font-family:Jost,sans-serif;color:#2b2724;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .blatt{width:210mm;height:297mm;display:flex;flex-direction:column}
-.g{height:99mm;position:relative;padding:8mm 10mm;border-bottom:.25mm dashed #b5b5b5;display:flex}
+.g{height:99mm;position:relative;padding:8mm 10mm;border-bottom:.25mm dashed #9a9a9a;display:flex}
 .g:last-child{border-bottom:0}.g:last-child .schere{display:none}
-.rahmen{flex:1;border:.35mm solid #8a8580;display:grid;grid-template-columns:60mm 1fr;position:relative}
-.rahmen:before{content:"";position:absolute;inset:1.6mm;border:.2mm solid #c9c4be;pointer-events:none}
-.links{background:#f1efec;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:6mm;border-right:.2mm solid #c9c4be}
+.rahmen{flex:1;border:.3mm solid #9a948e;display:grid;grid-template-columns:60mm 1fr;position:relative}
+.rahmen:before{content:"";position:absolute;inset:1.6mm;border:.2mm solid #cfcac4;pointer-events:none}
+.links{background:#f6f4f1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:6mm;border-right:.2mm solid #cfcac4;margin:1.6mm 0 1.6mm 1.6mm}
 .links img{width:44mm}
-.links p{margin-top:5mm;font-size:7pt;letter-spacing:.22em;text-transform:uppercase;color:#7a746e;line-height:1.7}
-.rechts{padding:8mm 9mm 6mm;display:flex;flex-direction:column}
-.kicker{font-size:7pt;letter-spacing:.34em;text-transform:uppercase;color:#8a8580}
-h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:34pt;line-height:1;margin:1.5mm 0 0;color:#2b2724}
-h1 em{color:#8f1d1d}
-.trenn{width:18mm;height:.3mm;background:#8f1d1d;margin:4mm 0 2mm}
-.wert{display:flex;align-items:flex-end;gap:3mm;margin-top:4mm}
-.wert span{font-family:'Cormorant Garamond',serif;font-size:13pt;color:#5d5751;white-space:nowrap}
-.wert i{flex:1;border-bottom:.3mm solid #8a8580;height:9mm;position:relative}
-.wert i:after{content:"€";position:absolute;right:1mm;bottom:1mm;font-family:'Cormorant Garamond',serif;font-size:16pt;color:#8a8580}
-.zwei{display:grid;grid-template-columns:28mm 1fr;gap:6mm;margin-top:6mm}
-.feld{display:flex;align-items:flex-end;gap:2mm;font-size:8pt;color:#7a746e}
-.feld i{flex:1;border-bottom:.25mm solid #b5b0aa;height:5mm}
-.klein{margin-top:auto;font-size:6.6pt;line-height:1.5;color:#8a8580}
-.schere{position:absolute;left:4mm;bottom:-2.3mm;font-size:9pt;color:#b5b5b5;background:#fff;padding:0 1mm}</style></head><body><div class="blatt"><div class="g"><div class="rahmen">
- <div class="links"><img src="logo-dunkel.svg" alt=""><p>Seit 2008<br>in Fußach am Bodensee</p></div>
+.akzent{width:10mm;height:.3mm;background:#8f1d1d;margin:5mm auto 0}
+.links p{margin-top:3.5mm;font-size:7.5pt;letter-spacing:.22em;text-transform:uppercase;color:#6f6963;line-height:1.7}
+.rechts{padding:9mm 10mm 7mm;display:flex;flex-direction:column;justify-content:space-between}
+h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:36pt;line-height:1;color:#2b2724}
+.trenn{width:18mm;height:.3mm;background:#8f1d1d;margin-top:3.5mm}
+.wert{display:flex;align-items:flex-end;gap:3mm}
+.wert span{font-family:'Cormorant Garamond',serif;font-size:15pt;color:#2b2724;white-space:nowrap}
+.wert i{flex:0 0 42mm;border-bottom:.3mm solid #2b2724;height:11mm}
+.wert b{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:20pt;line-height:1}
+.zwei{display:grid;grid-template-columns:26mm 30mm 1fr;gap:6mm;margin-top:7mm}
+.feld{display:flex;align-items:flex-end;gap:2mm;font-size:8.5pt;color:#5d5751;white-space:nowrap}
+.feld i{flex:1;border-bottom:.25mm solid #8a8580;height:7mm}
+.klein{font-size:7.5pt;line-height:1.45;color:#6f6963}
+.schere{position:absolute;left:10mm;bottom:-2.3mm;font-size:9pt;color:#9a9a9a;background:#fff;padding:0 1mm}</style></head><body><div class="blatt"><div class="g"><div class="rahmen">
+ <div class="links"><img src="logo-dunkel.svg" alt=""><div class="akzent"></div><p>Seit 2008<br>in Fußach</p></div>
  <div class="rechts">
-  <div class="kicker">Regalo · Geschenk</div>
-  <h1>Gutschein</h1>
-  <div class="trenn"></div>
-  <div class="wert"><span>im Wert von</span><i></i></div>
-  <div class="zwei"><div class="feld">Nr.<i></i></div><div class="feld">Datum, Unterschrift<i></i></div></div>
-  <p class="klein">Einlösbar für Speisen und Getränke im Restaurant sowie im Fleisch-Shop. Keine Barauszahlung.<br>Argentinisches Steakhaus GAUCHO · Rheinstraße 89 · 6972 Fußach · +43 5578 73027 · gaucho.at</p>
+  <div><h1>Gutschein</h1><div class="trenn"></div></div>
+  <div>
+   <div class="wert"><span>im Wert von</span><i></i><b>€</b></div>
+   <div class="zwei"><div class="feld">Nr.<i></i></div><div class="feld">Datum<i></i></div><div class="feld">Unterschrift<i></i></div></div>
+  </div>
+  <p class="klein">Einlösbar für Speisen und Getränke im Restaurant und im Fleisch-Shop. Keine Barauszahlung.<br>Rheinstraße 89 · 6972 Fußach · +43 5578 73027 · gaucho.at</p>
  </div></div><span class="schere">✂</span></div><div class="g"><div class="rahmen">
- <div class="links"><img src="logo-dunkel.svg" alt=""><p>Seit 2008<br>in Fußach am Bodensee</p></div>
+ <div class="links"><img src="logo-dunkel.svg" alt=""><div class="akzent"></div><p>Seit 2008<br>in Fußach</p></div>
  <div class="rechts">
-  <div class="kicker">Regalo · Geschenk</div>
-  <h1>Gutschein</h1>
-  <div class="trenn"></div>
-  <div class="wert"><span>im Wert von</span><i></i></div>
-  <div class="zwei"><div class="feld">Nr.<i></i></div><div class="feld">Datum, Unterschrift<i></i></div></div>
-  <p class="klein">Einlösbar für Speisen und Getränke im Restaurant sowie im Fleisch-Shop. Keine Barauszahlung.<br>Argentinisches Steakhaus GAUCHO · Rheinstraße 89 · 6972 Fußach · +43 5578 73027 · gaucho.at</p>
+  <div><h1>Gutschein</h1><div class="trenn"></div></div>
+  <div>
+   <div class="wert"><span>im Wert von</span><i></i><b>€</b></div>
+   <div class="zwei"><div class="feld">Nr.<i></i></div><div class="feld">Datum<i></i></div><div class="feld">Unterschrift<i></i></div></div>
+  </div>
+  <p class="klein">Einlösbar für Speisen und Getränke im Restaurant und im Fleisch-Shop. Keine Barauszahlung.<br>Rheinstraße 89 · 6972 Fußach · +43 5578 73027 · gaucho.at</p>
  </div></div><span class="schere">✂</span></div><div class="g"><div class="rahmen">
- <div class="links"><img src="logo-dunkel.svg" alt=""><p>Seit 2008<br>in Fußach am Bodensee</p></div>
+ <div class="links"><img src="logo-dunkel.svg" alt=""><div class="akzent"></div><p>Seit 2008<br>in Fußach</p></div>
  <div class="rechts">
-  <div class="kicker">Regalo · Geschenk</div>
-  <h1>Gutschein</h1>
-  <div class="trenn"></div>
-  <div class="wert"><span>im Wert von</span><i></i></div>
-  <div class="zwei"><div class="feld">Nr.<i></i></div><div class="feld">Datum, Unterschrift<i></i></div></div>
-  <p class="klein">Einlösbar für Speisen und Getränke im Restaurant sowie im Fleisch-Shop. Keine Barauszahlung.<br>Argentinisches Steakhaus GAUCHO · Rheinstraße 89 · 6972 Fußach · +43 5578 73027 · gaucho.at</p>
+  <div><h1>Gutschein</h1><div class="trenn"></div></div>
+  <div>
+   <div class="wert"><span>im Wert von</span><i></i><b>€</b></div>
+   <div class="zwei"><div class="feld">Nr.<i></i></div><div class="feld">Datum<i></i></div><div class="feld">Unterschrift<i></i></div></div>
+  </div>
+  <p class="klein">Einlösbar für Speisen und Getränke im Restaurant und im Fleisch-Shop. Keine Barauszahlung.<br>Rheinstraße 89 · 6972 Fußach · +43 5578 73027 · gaucho.at</p>
  </div></div><span class="schere">✂</span></div></div></body></html>
