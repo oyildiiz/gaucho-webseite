@@ -28,7 +28,7 @@ FIRMA = {
 }
 ZEITEN = [
     ("Dienstag – Freitag", "17:00 – 22:00"),
-    ("Samstag, Sonntag & Feiertage", "11:00 – 14:00 · 17:00 – 22:00"),
+    ("Samstag & Sonntag", "11:00 – 14:00 · 17:00 – 22:00"),
     ("Montag", "Ruhetag"),
 ]
 # Standard: die eigenen Funktionen unter /api. Mit der Umgebungsvariable GAUCHO_BACKEND=n8n läuft es wieder über n8n
